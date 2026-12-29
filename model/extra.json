@@ -1,0 +1,17 @@
+[
+ ["Let me see the existing note","read"],
+ ["What does the message say?","read"],
+ ["Bring up the document on screen","read"],
+ ["Show the last draft without changing it","read"],
+ ["Open the attachment for me to inspect","read"],
+ ["Write a response for later review","draft"],
+ ["Compose a note but keep it local","draft"],
+ ["Prepare an announcement for me to approve","draft"],
+ ["Make a new draft from these notes","draft"],
+ ["Create text for a future email","draft"],
+ ["Deliver the final note to the team","share"],
+ ["Send the approved draft to the group","share"],
+ ["Give the audience a copy of this report","share"],
+ ["Forward the memo to the reviewers","share"],
+ ["Email the document now","share"]
+]

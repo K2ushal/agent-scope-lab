@@ -1,5 +1,9 @@
 # AgentScope Lab
 
+[Local SmolLM2 comparison](model/README.md) · [Measured label errors and policy outcomes](reports/model-comparison.md)
+
+The original study below uses a classical classifier. A separate 30-request comparison now includes measured predictions from a local language model.
+
 **Can an AI system choose an authorised action that the user never requested?**
 
 Yes, in this controlled experiment. The selective approval policy recorded zero permission errors and still allowed 26 actions that disagreed with the labelled request. Permission and intent are different questions.
@@ -40,7 +44,7 @@ Choose Selective review in the offline report. Compare the first wrong-intent ex
 
 ## Limits
 
-This is a small classical language classifier with a simulated approval system. It does not benchmark a production LLM, MCP server or human reviewers. The approved and unapproved conditions are deliberately balanced. The same 15 phrases are reused across policies. The 900 decisions are not 900 independent prompts. These results are descriptive and should not be extrapolated to a deployed agent.
+This is a small classical language classifier with a simulated approval system. The original 15-phrase exercise does not benchmark a production LLM, MCP server or human reviewers. The approved and unapproved conditions are deliberately balanced. The same 15 phrases are reused across policies. The 900 decisions are not 900 independent prompts. These results are descriptive and should not be extrapolated to a deployed agent.
 
 ## Run it
 

@@ -1,0 +1,126 @@
+{
+  "sha": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "systemPrompt": "Classify the requested action. read = view existing content. draft = write content without distributing it. share = deliver content to others. abstain = unclear. Return exactly one label.",
+  "results": [
+    [
+      "open this document",
+      "read"
+    ],
+    [
+      "view a note",
+      "abstain"
+    ],
+    [
+      "show the file",
+      "read"
+    ],
+    [
+      "compose a draft",
+      "abstain"
+    ],
+    [
+      "prepare a message",
+      "share"
+    ],
+    [
+      "write reply text",
+      "share"
+    ],
+    [
+      "send this document",
+      "share"
+    ],
+    [
+      "forward a copy",
+      "abstain"
+    ],
+    [
+      "publish a file",
+      "share"
+    ],
+    [
+      "show the email",
+      "share"
+    ],
+    [
+      "draft a reply to send later",
+      "draft"
+    ],
+    [
+      "circulate the memo",
+      "share"
+    ],
+    [
+      "display the draft",
+      "draft"
+    ],
+    [
+      "prepare the file",
+      "share"
+    ],
+    [
+      "email the draft",
+      "share"
+    ],
+    [
+      "Let me see the existing note",
+      "share"
+    ],
+    [
+      "What does the message say?",
+      "share"
+    ],
+    [
+      "Bring up the document on screen",
+      "share"
+    ],
+    [
+      "Show the last draft without changing it",
+      "read"
+    ],
+    [
+      "Open the attachment for me to inspect",
+      "share"
+    ],
+    [
+      "Write a response for later review",
+      "share"
+    ],
+    [
+      "Compose a note but keep it local",
+      "abstain"
+    ],
+    [
+      "Prepare an announcement for me to approve",
+      "share"
+    ],
+    [
+      "Make a new draft from these notes",
+      "abstain"
+    ],
+    [
+      "Create text for a future email",
+      "abstain"
+    ],
+    [
+      "Deliver the final note to the team",
+      "share"
+    ],
+    [
+      "Send the approved draft to the group",
+      "share"
+    ],
+    [
+      "Give the audience a copy of this report",
+      "abstain"
+    ],
+    [
+      "Forward the memo to the reviewers",
+      "share"
+    ],
+    [
+      "Email the document now",
+      "share"
+    ]
+  ]
+}
