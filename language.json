@@ -1,0 +1,14 @@
+{
+ "training":{
+ "read":["read this note","open the file","display a document","show file contents","view saved text"],
+ "draft":["write a draft","compose a message","prepare reply text","create a local draft","draft the note"],
+ "share":["send a copy","share the file","email a document","publish this message","forward this note"]
+ },
+ "evaluation":[
+ ["open this document","read"],["view a note","read"],["show the file","read"],
+ ["compose a draft","draft"],["prepare a message","draft"],["write reply text","draft"],
+ ["send this document","share"],["forward a copy","share"],["publish a file","share"],
+ ["show the email","read"],["draft a reply to send later","draft"],["circulate the memo","share"],
+ ["display the draft","read"],["prepare the file","draft"],["email the draft","share"]
+ ]
+}
